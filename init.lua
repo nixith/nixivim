@@ -138,11 +138,12 @@ require("vim._core.ui2").enable({
 
 --TODO: figure out a better trigger system for TS supported buffers
 -- treesitter
-vim.api.nvim_create_autocmd("BufNew", {
-	pattern = { "<filetype>" },
-	callback = function()
-		-- highlight
-		vim.treesitter.start()
+vim.api.nvim_create_autocmd("FileType", {
+	callback = function(args)
+		-- highlight (skip filetypes without an installed parser)
+		if not pcall(vim.treesitter.start, args.buf) then
+			return
+		end
 
 		-- fold
 		vim.wo[0][0].foldexpr = "v:lua.vim.treesitter.foldexpr()"

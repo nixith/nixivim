@@ -1,8 +1,9 @@
 {
   "pins": {
     "flake-compat": {
-      "type": "Tarball",
+      "type": "Url",
       "url": "https://flakehub.com/f/edolstra/flake-compat/1.tar.gz",
+      "unpack": true,
       "hash": "sha256-NeCCThCEP3eCl2l/+27kNNK7QrwZB1IJCrXfrbv5oqU="
     },
     "nixCats": {
@@ -14,15 +15,16 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "f69ea013e328841a7def7037ed59788a76be8816",
-      "url": "https://github.com/BirdeeHub/nixCats-nvim/archive/f69ea013e328841a7def7037ed59788a76be8816.tar.gz",
-      "hash": "sha256-xBUa8Tl9V7IXI+VmLEuDc81La/EhoSn1C3EVSnJ3cfU="
+      "revision": "8fcebab53bfe800b963e8db5e28b63baa65850d3",
+      "url": "https://github.com/BirdeeHub/nixCats-nvim/archive/8fcebab53bfe800b963e8db5e28b63baa65850d3.tar.gz",
+      "hash": "sha256-jvoTU61m2p2knJMIvDwWqkhf5CrmKCkiCO0KR3GIryw="
     },
     "nixpkgs": {
       "type": "Channel",
       "name": "nixpkgs-unstable",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.05pre990482.c6d65881c562/nixexprs.tar.xz",
-      "hash": "sha256-TT4ptFjjqRdOAlPQRwXpV0ChKARdTvUYYpLMrDSVW4s="
+      "artifact": "nixexprs.tar.xz",
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1140914.5845f98838c9/nixexprs.tar.xz",
+      "hash": "sha256-xAEEzGwcA8fmOi+Ru9FYV3NxOk5dY4TaR9F99weRPB4="
     },
     "plugins-nvim-dap-view": {
       "type": "Git",
@@ -33,9 +35,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "e8199a2c2202415785b65799fa92e1a1cd2f4d4f",
-      "url": "https://github.com/igorlfs/nvim-dap-view/archive/e8199a2c2202415785b65799fa92e1a1cd2f4d4f.tar.gz",
-      "hash": "sha256-JTjvTXIj38bkaFBSKRr1kWu2/aveycD/n/Q3ETYIavw="
+      "revision": "0d5e27fc6ce2b1cb92f988b33cd83114c8187f44",
+      "url": "https://github.com/igorlfs/nvim-dap-view/archive/0d5e27fc6ce2b1cb92f988b33cd83114c8187f44.tar.gz",
+      "hash": "sha256-0Pfv2fu0vBd5iRtb/1qpeVdn1stSVSkuTLE51hIPMNY="
     },
     "rustowl": {
       "type": "Git",
@@ -46,10 +48,10 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "2728f7f9d2c785506f0f8f9cb38cc4232e97a629",
-      "url": "https://github.com/nix-community/rustowl-flake/archive/2728f7f9d2c785506f0f8f9cb38cc4232e97a629.tar.gz",
-      "hash": "sha256-017MUbvwOswy/VUo9YCG+xL+tck4xhHYmpC7KAyU+Ns="
+      "revision": "08f09bd1e48db172b894a78b9b2db70eee65d68f",
+      "url": "https://github.com/nix-community/rustowl-flake/archive/08f09bd1e48db172b894a78b9b2db70eee65d68f.tar.gz",
+      "hash": "sha256-wP2pVWr8RfpP2aM9XSj/0vSyjiLetUuVAq0iKKspafA="
     }
   },
-  "version": 7
+  "version": 8
 }
